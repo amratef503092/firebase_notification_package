@@ -1,0 +1,24 @@
+name: firebase_notification_service
+description: A comprehensive Firebase notification service package with image support for Flutter applications.
+version: 1.0.0
+homepage: https://github.com/amratef503092/firebase_notification_package
+repository: https://github.com/amratef503092/firebase_notification_package
+issue_tracker: https://github.com/amratef503092/firebase_notification_package/issues
+
+environment:
+  sdk: ^3.8.1
+  flutter: ">=3.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  firebase_messaging: ^16.0.0
+  flutter_local_notifications: ^19.5.0
+  app_settings: ^6.1.1
+  path_provider: ^2.1.2
+  dio: ^5.9.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
